@@ -1,0 +1,9 @@
+export const CHAT_NAMESPACE = "/chat";
+export const DEFAULT_HOST = "0.0.0.0";
+export const DEFAULT_PORT = 7777;
+export const DEFAULT_CORS_ORIGIN = "http://localhost:4444";
+export const DEFAULT_CHAT_TTL_MS = 60_000;
+export const DEFAULT_EXPIRY_TICK_MS = 100;
+export const DEFAULT_RATE_LIMIT_WINDOW_MS = 400;
+export const DEFAULT_MAX_MESSAGE_LENGTH = 500;
+export const MAX_NICKNAME_LENGTH = 20;
